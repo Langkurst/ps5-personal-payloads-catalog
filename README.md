@@ -7,7 +7,7 @@ Your own **payload repository** for the **PS5 Payload Manager (`pldmgr`)**. In t
 You choose which GitHub repositories to track, and a GitHub Action keeps `payloads.json` pointing to the latest `.elf`/`.bin` release of each one. The PS5 Payload Manager then shows the new versions, so you can update your payloads directly on the PS5. There is no need to download files or copy them over by hand.
 
 ## Quick start
-
+ 
 1. **Fork** this GitHub repository.
 2. In your fork, open the **Actions** tab and click the button to enable workflows.
 3. Go to **Settings → Actions → General**, and under **Workflow permissions** select **Read and write permissions**. Save.
