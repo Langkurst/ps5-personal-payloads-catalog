@@ -364,10 +364,10 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS on Vice City for jailbroken PS5 [.elf]",
-      "filename": "GTAVI.UnlockFPS_v1.18.elf",
-      "version": "1.18",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf"
+      "description": "Unlock FPS on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "filename": "GTAVI.UnlockFPS_v1.20.elf",
+      "version": "1.20",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf"
     },
     {
       "id": "gcoding97-ps5-game-compressor",
@@ -413,9 +413,9 @@
       "id": "itsplk-ps5-payload-manager",
       "name": "ps5-payload-manager",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "filename": "pldmgr_v0.6.4.elf",
-      "version": "0.6.4",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf"
+      "filename": "pldmgr_v0.6.5.elf",
+      "version": "0.6.5",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf"
     },
     {
       "id": "itsplk-ps5-pkg-manager",
@@ -533,9 +533,9 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.0.9.elf",
-      "version": "13.0.9",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.9/ps5upload-13.0.9.elf"
+      "filename": "ps5upload-13.0.13.elf",
+      "version": "13.0.13",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.13/ps5upload-13.0.13.elf"
     },
     {
       "id": "armanate-rdr2-60fps-runtime-patcher",
@@ -550,8 +550,8 @@
       "name": "RecompStore",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
       "filename": "RecompStore-Installer.elf",
-      "version": "2.7.4",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v2.7.4/RecompStore-Installer.elf"
+      "version": "3.0.0",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v3.0.0/RecompStore-Installer.elf"
     },
     {
       "id": "drakmor-shadowmountplus",
