@@ -168,9 +168,9 @@
       "name": "kraken-mount",
       "description": "Minimalist PS5 game mounter",
       "filename": "kraken-mount.elf",
-      "version": "0.4.3",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
-      "released": "2026-11-29T11:35:52Z"
+      "version": "0.4.4",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "released": "2026-12-02T15:01:14Z"
     },
     {
       "id": "drakmor-kstuff-lite",
@@ -365,10 +365,10 @@
       "id": "igorwojda-ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
       "description": "Disk Space Analyzer for PS5",
-      "filename": "disk-space-analyzer-v1.5.0.elf",
-      "version": "1.5.0",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
-      "released": "2026-12-02T00:20:40Z"
+      "filename": "disk-space-analyzer-v1.6.1.elf",
+      "version": "1.6.1",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
+      "released": "2026-12-03T08:36:49Z"
     },
     {
       "id": "quer3q-ps5-dump-forge",
@@ -409,11 +409,11 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "filename": "GTAVI.UnlockFPS_v1.30.elf",
-      "version": "1.30",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
-      "released": "2026-12-01T11:59:19Z"
+      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "filename": "GTAVI.UnlockFPS_v1.32.elf",
+      "version": "1.32",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
+      "released": "2026-12-02T14:10:28Z"
     },
     {
       "id": "gcoding97-ps5-game-compressor",
@@ -518,10 +518,10 @@
       "id": "holdmysocks-ps5-tailscale",
       "name": "ps5-tailscale",
       "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
-      "filename": "tailscale-0.7.5.elf",
-      "version": "0.7.5",
-      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
-      "released": "2026-11-19T13:00:20Z"
+      "filename": "tailscale-0.7.6.elf",
+      "version": "0.7.6",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
+      "released": "2026-12-02T20:53:23Z"
     },
     {
       "id": "neokuze-ps5-tailscale",
@@ -599,10 +599,10 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.0.19.elf",
-      "version": "13.0.19",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.19/ps5upload-13.0.19.elf",
-      "released": "2026-12-02T07:51:30Z"
+      "filename": "ps5upload-13.0.22.elf",
+      "version": "13.0.22",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
+      "released": "2026-12-03T07:51:01Z"
     },
     {
       "id": "armanate-rdr2-60fps-runtime-patcher",
