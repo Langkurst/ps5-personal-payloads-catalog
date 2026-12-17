@@ -344,12 +344,12 @@
       "name": "onionHEN",
       "description": "Yet another toolbox for jailbroken PS5",
       "filename": "OnionHEN.elf",
-      "version": "1.0.0-beta8",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+      "version": "1.0.0-beta9",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
-      "last_update": "2026-12-14",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+      "last_update": "2026-12-17",
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
     },
     {
